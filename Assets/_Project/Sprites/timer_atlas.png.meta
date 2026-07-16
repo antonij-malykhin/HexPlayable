@@ -1,0 +1,597 @@
+fileFormatVersion: 2
+guid: 822557347d826f549a9785c22f56c320
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: timer_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 315
+        width: 150
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e1ffab81e3f4844790d03f079689b16
+      internalID: -1393366272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 371
+        width: 306
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 29, y: 30, z: 37, w: 30}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a2499263d310d94887875f040ca6fb8
+      internalID: 582533463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 315
+        width: 310
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 0, z: 21, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d206b03a4df9156448969ae059efcdeb
+      internalID: 2030776908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 261
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48260eafe2fb3c42a0fee43829eb63e
+      internalID: -915621945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 188
+        width: 112
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 55, y: 57, z: 55, w: 54}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6bfe1a263350542b3439e35b5f4a5b
+      internalID: 89244128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 219
+        width: 23
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e30e2f1536effc4a80c7200c85f2689
+      internalID: -1658668050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 244
+        width: 163
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 22, y: 0, z: 19, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6dfced8e7faea04a8e872d934e4e1e0
+      internalID: -759961325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 214
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 881401f7144c6d34c8b1fcbf8d859d12
+      internalID: -500544611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 196
+        width: 206
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 19, y: 17, z: 19, w: 14}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5506f5772ff7e24f847bb9a198a56f4
+      internalID: -1846272917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 103
+        width: 354
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 32, y: 32, z: 34, w: 30}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83037dcf1dffc834395178708e99abde
+      internalID: 237551814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 136
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ae458297b0ca74198a782393faf410
+      internalID: 1763660388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 136
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0b8187bca27e6499bdb528d01349a9
+      internalID: 386577824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 50
+        width: 318
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67c5f6852bebfa4ab4c02bd4434cf9f
+      internalID: -528979059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 31
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0955a66249291a34a8409a26d8357976
+      internalID: -1090379797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 31
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f14de4d8b66b74797ebecfc74353c3
+      internalID: -67966893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: timer_atlas_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 21
+        width: 318
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41934acfc23e3984ea993864656322e7
+      internalID: -930031816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: -236, y: -207}
+      - {x: -237, y: -209}
+      - {x: -237, y: -229}
+      - {x: -235, y: -231}
+      - {x: 85, y: -231}
+      - {x: 85, y: -207}
+    - - {x: 103, y: -152}
+      - {x: 98, y: -155}
+      - {x: 98, y: -212}
+      - {x: 100, y: -221}
+      - {x: 158, y: -221}
+      - {x: 166, y: -203}
+      - {x: 166, y: -161}
+      - {x: 152, y: -152}
+    - - {x: 212, y: -152}
+      - {x: 188, y: -152}
+      - {x: 168, y: -166}
+      - {x: 168, y: -213}
+      - {x: 179, y: -220}
+      - {x: 183, y: -221}
+      - {x: 225, y: -221}
+      - {x: 236, y: -205}
+      - {x: 236, y: -177}
+      - {x: 229, y: -159}
+    - - {x: -237, y: -166}
+      - {x: -237, y: -202}
+      - {x: 84, y: -202}
+      - {x: 85, y: -199}
+      - {x: 85, y: -167}
+      - {x: 80, y: -166}
+    - - {x: -237, y: -74}
+      - {x: -237.82959, y: -151.291}
+      - {x: 121, y: -149}
+      - {x: 121, y: -74}
+    - - {x: 143, y: -74}
+      - {x: 138, y: -77}
+      - {x: 138, y: -116}
+      - {x: 180, y: -116}
+      - {x: 181, y: -115}
+      - {x: 181, y: -78}
+      - {x: 180, y: -74}
+    - - {x: 214, y: -72}
+      - {x: 194, y: -72}
+      - {x: 194, y: -114}
+      - {x: 196, y: -116}
+      - {x: 236, y: -116}
+      - {x: 236, y: -87}
+      - {x: 227, y: -73}
+    - - {x: -152, y: 53}
+      - {x: -166, y: 26}
+      - {x: -166, y: -48}
+      - {x: -145, y: -64}
+      - {x: -60, y: -64}
+      - {x: -50, y: -40}
+      - {x: -50, y: 27}
+      - {x: -78, y: 53}
+    - - {x: 16, y: -16}
+      - {x: 16, y: -48}
+      - {x: 19, y: -56}
+      - {x: 225, y: -56}
+      - {x: 226, y: -55}
+      - {x: 226, y: -16}
+    - - {x: -226, y: -12}
+      - {x: -228, y: -16}
+      - {x: -228, y: -36}
+      - {x: -227, y: -38}
+      - {x: -185, y: -38}
+      - {x: -185, y: -13}
+      - {x: -191, y: -12}
+    - - {x: -32, y: 40}
+      - {x: -32, y: -32}
+      - {x: -27, y: -33}
+      - {x: -6, y: -33}
+      - {x: -5, y: -32}
+      - {x: -5, y: -14}
+      - {x: -22, y: 40}
+    - - {x: -19, y: -18}
+      - {x: -18, y: -18}
+      - {x: -18, y: -21}
+      - {x: -20, y: -21}
+    - - {x: 21, y: 33}
+      - {x: 15, y: 23}
+      - {x: 15, y: -3}
+      - {x: 21, y: -8}
+      - {x: 170, y: -8}
+      - {x: 182, y: 2}
+      - {x: 182, y: 25}
+      - {x: 172, y: 33}
+    - - {x: -226, y: 43}
+      - {x: -228, y: 39}
+      - {x: -228, y: 13}
+      - {x: -224, y: 9}
+      - {x: -193, y: 9}
+      - {x: -185, y: 18}
+      - {x: -185, y: 37}
+      - {x: -187, y: 43}
+    - - {x: -139, y: 237}
+      - {x: -175, y: 237}
+      - {x: -187, y: 236}
+      - {x: -236, y: 172}
+      - {x: -237, y: 170}
+      - {x: -237, y: 95}
+      - {x: -220, y: 63}
+      - {x: -118, y: 63}
+      - {x: -83, y: 79}
+      - {x: -83, y: 164}
+      - {x: -90, y: 190}
+    - - {x: -79, y: 107}
+      - {x: -79, y: 63}
+      - {x: 235, y: 63}
+      - {x: 235, y: 107}
+    - - {x: -59, y: 196}
+      - {x: -75, y: 188}
+      - {x: -75, y: 119}
+      - {x: 234, y: 119}
+      - {x: 235, y: 124}
+      - {x: 235, y: 185}
+      - {x: 222, y: 196}
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      timer_atlas_0: -1393366272
+      timer_atlas_1: 582533463
+      timer_atlas_10: 1763660388
+      timer_atlas_11: 386577824
+      timer_atlas_12: -528979059
+      timer_atlas_13: -1090379797
+      timer_atlas_14: -67966893
+      timer_atlas_15: -930031816
+      timer_atlas_2: 2030776908
+      timer_atlas_3: -915621945
+      timer_atlas_4: 89244128
+      timer_atlas_5: -1658668050
+      timer_atlas_6: -759961325
+      timer_atlas_7: -500544611
+      timer_atlas_8: -1846272917
+      timer_atlas_9: 237551814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
