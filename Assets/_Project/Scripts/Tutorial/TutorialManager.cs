@@ -41,7 +41,6 @@ public sealed class TutorialManager : MonoBehaviour
         }
 
         SetTutorialVisible(true);
-        LunaBridge.Track("tutorial_start");
     }
 
     public void NotifyStackPickedFromTray()

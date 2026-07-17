@@ -14,6 +14,7 @@ public class EndCardView : MonoBehaviour
     [SerializeField] private float showMaskDuration = 0.5f;
     [SerializeField] private float buttonSizeChangeDuration = 0.5f;
     [SerializeField] private Vector3 buttonSmallSizeScale = new Vector3(0.8f, 0.8f, 0.8f);
+    private IPlayableService playableService;
 
     public void Initialize()
     {
@@ -45,8 +46,6 @@ public class EndCardView : MonoBehaviour
 
     public void OnCtaClicked()
     {
-        LunaBridge.Track("cta_click");
-        LunaBridge.InstallPlayable();
         OnCtaClickedAction?.Invoke();
     }
 }

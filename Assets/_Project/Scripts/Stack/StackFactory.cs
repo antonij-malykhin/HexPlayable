@@ -32,7 +32,8 @@ public class StackFactory : IStackFactory
             stackView = Object.Instantiate(stackViewPrefab, slotParent, false);
         }
 
-        //Stack stackModel = SetRandomizedState(stackView);
+        stackView.transform.localScale = Vector3.zero;
+        
         Stack stackModel = SetTwoColorState(stackView);
         StackController stack = new StackController(
             stackModel,
@@ -44,7 +45,6 @@ public class StackFactory : IStackFactory
         
         return stack;
     }
-
 
     public void RealizeStack(StackController stack)
     {
@@ -66,64 +66,6 @@ public class StackFactory : IStackFactory
         Stack stackModel = new Stack(colorIndexes, randomCount);
         stackView.SetupItemsView(itemViews);
         return stackModel;
-    }
-
-    private Stack SetRandomizedState(StackView stackView)
-    {
-        int randomCount = config.GetRandomStackCount();
-        int[] colorIndexes = new int[randomCount];
-        for (int i = 0; i < colorIndexes.Length; i++)
-        {
-            colorIndexes[i] = config.GetRandomColorIndex();
-        }
-
-        StackItemView[] itemViews = CreateItemViewsByColorIndexes(colorIndexes, stackItemViewPrefabs);
-        Stack stackModel = new Stack(colorIndexes, randomCount);
-        stackView.SetupItemsView(itemViews);
-        return stackModel;
-    }
-
-    private StackItemView[] CreateItemViewsByTwoColorIndexes(int firstColor, int secondColor, int randomCount, StackItemView[] stackItemViewPrefabs)
-    {
-        if (stackItemViewPrefabs == null || stackItemViewPrefabs.Length == 0)
-        {
-            throw new System.ArgumentException("Stack item view prefabs cannot be null or empty.");
-        }
-
-        StackItemView[] itemViews = new StackItemView[randomCount];
-        for (int i = 0; i < randomCount; i++)
-        {
-            if (i < randomCount / 2)
-            {
-                if (stackPool.HasItemViewInPool(firstColor))
-                {
-                    itemViews[i] = stackPool.GetItemViewFromPool(firstColor);
-                    continue;
-                }
-                else
-                {
-                    StackItemView prefab = stackItemViewPrefabs[firstColor];
-                    itemViews[i] = Object.Instantiate(prefab);
-                    itemViews[i].ColorIndex = firstColor;
-                }
-            }
-            else
-            {
-                if (stackPool.HasItemViewInPool(secondColor))
-                {
-                    itemViews[i] = stackPool.GetItemViewFromPool(secondColor);
-                    continue;
-                }
-                else
-                {
-                    StackItemView prefab = stackItemViewPrefabs[secondColor];
-                    itemViews[i] = Object.Instantiate(prefab);
-                    itemViews[i].ColorIndex = secondColor;
-                }
-            }
-        }
-
-        return itemViews;
     }
 
     private StackItemView[] CreateItemViewsByColorIndexes(int[] colorIndexes, StackItemView[] stackItemViewPrefabs)

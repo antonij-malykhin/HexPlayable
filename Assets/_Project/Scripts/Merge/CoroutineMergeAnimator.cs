@@ -48,7 +48,6 @@ public class CoroutineMergeAnimator : IMergeAnimator
             yield return null;
         }
 
-        //itemTransform.localScale = Vector3.zero;
         GameObject.Destroy(itemTransform.gameObject);
     }
 

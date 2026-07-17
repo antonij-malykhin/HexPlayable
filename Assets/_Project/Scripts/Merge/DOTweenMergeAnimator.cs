@@ -31,6 +31,7 @@ class DOTweenMergeAnimator : IMergeAnimator
         yield return AnimateItemEdgeFlipTween(itemTransform, startPosition, endPosition, duration);
     }
 
+    //Метод багует в вебе, заменил на коротину
     private IEnumerator AnimateItemEdgeFlipTween(Transform itemTransform, Vector3 startPosition, Vector3 endPosition, float duration)
     {
         Vector3 travel = endPosition - startPosition;

@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "0ee1a5e81a01f2f4bafc5313fd069128",
-    "applicationID": 0,
-    "creativeName": "",
+    "applicationID": 41327,
+    "creativeName": "Hex",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -5427,7 +5427,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemStopBehavior",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemSubEmitterProperties",
@@ -7911,7 +7911,7 @@
             },
             {
                 "name": "DG.Tweening.Core.Enums.FilterType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "DG.Tweening.Core.Enums.NestedTweenFailureBehaviour",
@@ -7919,7 +7919,7 @@
             },
             {
                 "name": "DG.Tweening.Core.Enums.OperationType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "DG.Tweening.Core.Enums.RewindCallbackMode",
@@ -20786,10 +20786,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "S#get",
-                        "excluded": true
-                    },
-                    {
                         "name": "$ctor1",
                         "excluded": false
                     },
@@ -20802,16 +20798,8 @@
                         "excluded": false
                     },
                     {
-                        "name": "equals",
-                        "excluded": true
-                    },
-                    {
                         "name": "getHashCode",
                         "excluded": false
-                    },
-                    {
-                        "name": "toString",
-                        "excluded": true
                     },
                     {
                         "name": "$clone",
@@ -21747,7 +21735,7 @@
                     },
                     {
                         "name": "AddListener",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RemoveListener",
@@ -23767,7 +23755,7 @@
                 "instanceMethods": [
                     {
                         "name": "onClick#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "onClick#set",
@@ -24075,7 +24063,7 @@
                     },
                     {
                         "name": "Initialize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShowEndCard",
@@ -24087,7 +24075,7 @@
                     },
                     {
                         "name": "OnCtaClicked",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -24203,6 +24191,10 @@
                     },
                     {
                         "name": "ColorsCount#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InstantiateStackDuration#get",
                         "excluded": false
                     }
                 ]
@@ -24498,14 +24490,6 @@
                     {
                         "name": "UpdateHoveredCell",
                         "excluded": false
-                    },
-                    {
-                        "name": "ScreenToWorld",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnDrawGizmos",
-                        "excluded": true
                     }
                 ]
             },
@@ -24568,34 +24552,16 @@
                         "excluded": false
                     },
                     {
-                        "name": "AnimateHue",
-                        "excluded": true
-                    },
-                    {
                         "name": "CacheInitialHandRotation",
                         "excluded": false
                     },
                     {
                         "name": "Unsubscribe",
                         "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "LunaBridge",
-                "staticMethods": [],
-                "instanceMethods": [
+                    },
                     {
-                        "name": "Track",
+                        "name": "RunDOTweenMediumWarningAnimation",
                         "excluded": false
-                    },
-                    {
-                        "name": "InstallPlayable",
-                        "excluded": true
-                    },
-                    {
-                        "name": "TryInvokeInstall",
-                        "excluded": true
                     }
                 ]
             },
@@ -24696,10 +24662,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "IsDragging#get",
-                        "excluded": true
-                    },
-                    {
                         "name": "StackData#get",
                         "excluded": false
                     },
@@ -24792,10 +24754,6 @@
                     {
                         "name": "ctor",
                         "excluded": false
-                    },
-                    {
-                        "name": "SetColorIndex",
-                        "excluded": true
                     }
                 ]
             },
@@ -24838,10 +24796,6 @@
                     {
                         "name": "AnimateMoveTo$1",
                         "excluded": false
-                    },
-                    {
-                        "name": "AnimateMerge",
-                        "excluded": true
                     },
                     {
                         "name": "SetupItemsView",
@@ -24922,6 +24876,10 @@
                     {
                         "name": "GetSlotAnchor",
                         "excluded": false
+                    },
+                    {
+                        "name": "SlotAnchors#get",
+                        "excluded": true
                     }
                 ]
             },
@@ -25095,7 +25053,7 @@
                     },
                     {
                         "name": "InstallFullGame",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -25971,7 +25929,7 @@
                     },
                     {
                         "name": "FilteredOperation",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Complete",
@@ -26317,7 +26275,7 @@
                     },
                     {
                         "name": "Kill",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Kill$1",
@@ -26793,7 +26751,7 @@
                     },
                     {
                         "name": "DOKill",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOKill$1",
@@ -28208,20 +28166,12 @@
                         "excluded": false
                     },
                     {
-                        "name": "SetRandomizedState",
-                        "excluded": false
-                    },
-                    {
                         "name": "CreateItemViewsByColorIndexes",
                         "excluded": false
                     },
                     {
                         "name": "SetTwoColorState",
                         "excluded": false
-                    },
-                    {
-                        "name": "CreateItemViewsByTwoColorIndexes",
-                        "excluded": true
                     }
                 ]
             },
@@ -28231,7 +28181,7 @@
                 "instanceMethods": [
                     {
                         "name": "main#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "emission#get",
@@ -28467,7 +28417,7 @@
                     },
                     {
                         "name": "Stop",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Stop$1",
@@ -28497,6 +28447,18 @@
                 "instanceMethods": [
                     {
                         "name": "PlayConsumeEffect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetEffect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReturnToPoolAfterDelay",
                         "excluded": false
                     }
                 ]
@@ -28682,6 +28644,20 @@
                     {
                         "name": "BakeMesh",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "TrayAnimator",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AnimateInstantiateStackToSlot",
+                        "excluded": false
                     }
                 ]
             }

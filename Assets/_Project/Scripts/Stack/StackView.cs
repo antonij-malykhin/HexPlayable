@@ -73,7 +73,7 @@ public sealed class StackView : MonoBehaviour
     {
         Transform root = itemsRoot != null ? itemsRoot : transform;
         int safeIndex = Mathf.Max(0, itemIndex);
-        Vector3 local = new Vector3(0f, (safeIndex + 0.5f) * itemVerticalOffset, 0f);
+        Vector3 local = new Vector3(0f, safeIndex * itemVerticalOffset, 0f);
         return root.TransformPoint(local);
     }
 
@@ -128,17 +128,6 @@ public sealed class StackView : MonoBehaviour
         }
 
         yield return animator.AnimateMoveTo(this, transform, targetPosition, duration, onComplete);
-    }
-
-    public void AnimateMerge(Vector3 targetPosition, float duration, Action onComplete)
-    {
-        if (animator == null)
-        {
-            Debug.LogWarning("Animator is not assigned.");
-            return;
-        }
-
-        animator.AnimateMerge(this, transform, targetPosition, duration, onComplete);
     }
 
     public StackItemView[] GetItemViews()

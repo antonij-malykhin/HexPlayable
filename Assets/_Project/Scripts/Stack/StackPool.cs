@@ -11,6 +11,7 @@ public class StackPool
     {
         this.poolRoot = poolRoot;
     }
+    
     public void ReturnStack(StackController stack)
     {
         StackItemView[] itemViews = stack.GetItemViews();
@@ -56,7 +57,6 @@ public class StackPool
 
     public bool HasItemViewInPool(int colorIndex)
     {
-        return false;
         for (int i = 0; i < stackItemViewPool.Count; i++)
         {
             StackItemView itemView = stackItemViewPool[i];
@@ -71,7 +71,6 @@ public class StackPool
 
     public bool HasStackViewInPool()
     {
-        return false;
         return stackViewsPool.Count > 0;
     }
 }

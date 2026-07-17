@@ -7,6 +7,7 @@ public sealed class TrayView : MonoBehaviour
     [SerializeField] private float slotSpacing = 1.35f;
 
     public int SlotCount => 3;
+    public Transform[] SlotAnchors => slotAnchors;
 
     private void Awake()
     {

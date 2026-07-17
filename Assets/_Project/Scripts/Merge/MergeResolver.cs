@@ -32,7 +32,6 @@ public class MergeResolver : MonoBehaviour
         gameManager = manager;
         this.gridController = gridController;
 
-        //mergeAnimator = new DOTweenMergeAnimator(transferArcHeight);
         mergeAnimator = new CoroutineMergeAnimator(this, transferArcHeight);
     }
 
@@ -174,11 +173,20 @@ public class MergeResolver : MonoBehaviour
                 }
             }
         }
+
         while (movedInPass && passCount < maxPasses);
 
-        if (gameManager != null && gameManager.Config != null && targetStack.Count >= gameManager.Config.DestructionThreshold && targetStack.AllElementsSameColor())
+        if (targetStack.Count >= gameManager.Config.DestructionThreshold && targetStack.AllElementsSameColor())
         {
             yield return ConsumeStack(targetStack);
+        }
+        
+        foreach (StackNode node in neighborNodes)
+        {
+            if (node.Stack.Count >= gameManager.Config.DestructionThreshold && node.Stack.AllElementsSameColor())
+            {
+                yield return ConsumeStack(node.Stack);
+            }
         }
 
         if (gameManager != null)

@@ -6,8 +6,6 @@ public struct HexCoord : IEquatable<HexCoord>
     public int Q;
     public int R;
 
-    public int S => -Q - R;
-
     public HexCoord(int q, int r)
     {
         Q = q;
@@ -19,13 +17,4 @@ public struct HexCoord : IEquatable<HexCoord>
 
     public bool Equals(HexCoord other)
         => Q == other.Q && R == other.R;
-
-    public override bool Equals(object obj)
-        => obj is HexCoord other && Equals(other);
-
-    public override int GetHashCode()
-        => HashCode.Combine(Q, R);
-
-    public override string ToString()
-        => $"({Q},{R})";
 }

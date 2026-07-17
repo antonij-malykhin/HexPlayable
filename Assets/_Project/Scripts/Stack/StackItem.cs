@@ -6,9 +6,4 @@ public class StackItem
     {
         ColorIndex = colorIndex;
     }
-
-    public void SetColorIndex(int colorIndex)
-    {
-        ColorIndex = colorIndex;
-    }
 }

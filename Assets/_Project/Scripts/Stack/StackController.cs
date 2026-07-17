@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using UnityEngine;
 
@@ -14,7 +13,6 @@ public class StackController
     public int TopColorIndex => stackModel?.TopColorIndex ?? -1;
     public Cell CurrentCell => currentCell;
     public int Count => stackModel?.Count ?? 0;
-    public bool IsDragging => isDragging;
     public int TraySlotIndex { get; private set; } = -1;
     public Stack StackData => stackModel;
 

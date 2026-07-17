@@ -11,6 +11,7 @@ public class GameConfig : ScriptableObject
     [SerializeField] private int maxStackCount = 5;
     [SerializeField] private int destructionThreshold = 10;
     [SerializeField] private int colorsCount = 7;
+    [SerializeField] private float instantiateStackDuration = 0.3f;
     [Header("Animation Settings")]
     [Header("Animation Drag and Drop")]
 
@@ -52,6 +53,7 @@ public class GameConfig : ScriptableObject
     public float ConsumeItemDelay { get => consumeItemDelay; }
     public float TransferArcHeight { get => transferArcHeight; }
     public int ColorsCount { get => colorsCount; }
+    public float InstantiateStackDuration { get => instantiateStackDuration; }
 
     public int GetRandomStackCount()
     {

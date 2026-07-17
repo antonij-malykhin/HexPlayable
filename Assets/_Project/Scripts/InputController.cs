@@ -101,9 +101,6 @@ public sealed class InputController : MonoBehaviour
         {
             yield return StartCoroutine(gameManager?.GridController?.AttachStackToCell(draggedStack, gameManager!.LastCellReadyForAttach));
             gameManager?.OnStackPlaced(draggedStack);
-        } else
-        {
-            //draggedStack.ReturnToHome();
         }
 
         activeStack = null;
@@ -170,19 +167,7 @@ public sealed class InputController : MonoBehaviour
 
         gameManager.GridController.TrySetHoveredCell(coord);
     }
-
-    private Vector3 ScreenToWorld(Vector2 screenPosition)
-    {
-        Camera camera = worldCamera != null ? worldCamera : Camera.main;
-        if (camera == null)
-        {
-            return screenPosition;
-        }
-
-        Vector3 point = new Vector3(screenPosition.x, screenPosition.y, camera.nearClipPlane);
-        return camera.ScreenToWorldPoint(point);
-    }
-
+#if UNITY_EDITOR
     private void OnDrawGizmos()
     {
         if (isDragging && activeStack != null)
@@ -193,4 +178,5 @@ public sealed class InputController : MonoBehaviour
             Gizmos.DrawSphere(dragPositionOnBoard, 0.5f);
         }
     }
+#endif
 }

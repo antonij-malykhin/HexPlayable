@@ -29,6 +29,7 @@ public class WinLoseView : MonoBehaviour
 
     public void Initialize()
     {
+        endCardView.Initialize();
         HideAll();
         endCardView.OnCtaClickedAction += () => OnCtaClickedAction?.Invoke();
     }
@@ -42,7 +43,7 @@ public class WinLoseView : MonoBehaviour
         loseRoot.SetActive(true);
         loseImage.SetActive(true);
         Sequence sequence = DOTween.Sequence();
-        sequence.Append(loseBackground.DOFade(1f, backgroundFadeDuration));
+        sequence.Append(loseBackground.DOFade(.9f, backgroundFadeDuration));
         sequence.Join(loseImage.transform.DOLocalRotate(Vector3.zero, imageRotateDuration, RotateMode.FastBeyond360).SetEase(Ease.OutBack));
         sequence.Join(loseImage.transform.DOScale(Vector3.one, imageScaleDuration).SetEase(Ease.OutBack));
         float totalDelay = backgroundFadeDuration + imageRotateDuration + preShowEndCardDelay;
@@ -69,7 +70,7 @@ public class WinLoseView : MonoBehaviour
         winRoot.SetActive(true);
         winImage.SetActive(true);
         Sequence sequence = DOTween.Sequence();
-        sequence.Append(winBackground.DOFade(1f, backgroundFadeDuration));
+        sequence.Append(winBackground.DOFade(.9f, backgroundFadeDuration));
         sequence.Join(winImage.transform.DOLocalRotate(Vector3.zero, imageRotateDuration, RotateMode.FastBeyond360).SetEase(Ease.OutBack));
         sequence.Join(winImage.transform.DOScale(Vector3.one, imageScaleDuration).SetEase(Ease.OutBack));
         float totalDelay = backgroundFadeDuration + imageRotateDuration + preShowEndCardDelay;

@@ -77,7 +77,6 @@ public sealed class GridCellView : MonoBehaviour
         ApplyHighlightColor(currentHighlightColor);
     }
 
-
     private IEnumerator AnimateScale(Vector3 targetScale, float duration)
     {
         float startZ = targetTransformScaleChange.localScale.z;

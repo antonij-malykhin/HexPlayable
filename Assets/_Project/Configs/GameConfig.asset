@@ -13,21 +13,22 @@ MonoBehaviour:
   m_Name: GameConfig
   m_EditorClassIdentifier: 
   hexGridConfig: {fileID: 11400000, guid: b47fcbc7531b9d24eb9a8c53b1e3dd7b, type: 2}
-  levelDurationSeconds: 60
+  levelDurationSeconds: 25
   minStackCount: 1
   maxStackCount: 5
-  destructionThreshold: 2
+  destructionThreshold: 10
   colorsCount: 7
+  instantiateStackDuration: 0.3
   dragScale: 1.1
   dragMoveDuration: 0.1
   snapBackDuration: 0.25
   cellHoverScaleMultiplier: 3
   cellHoverEnterDuration: 0.15
   cellHoverExitDuration: 0.3
-  mergeBaseDuration: 0.5
+  mergeBaseDuration: 0.4
   mergeSpeedMultiplier: 1.3
-  consumeItemDuration: 0.1
-  consumeItemDelay: 0.03
+  consumeItemDuration: 0.4
+  consumeItemDelay: 0.1
   transferArcHeight: 0.5
   stackItemViewPrefabs:
   - {fileID: 3448974144351619346, guid: 47534994c9361d3408b8e8e5451f94ef, type: 3}

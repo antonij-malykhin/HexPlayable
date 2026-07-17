@@ -8,6 +8,7 @@ public sealed class TrayController : MonoBehaviour
     private List<StackController> trayStacks;
     private int activeSlotIndex = -1;
     private IStackFactory stackFactory;
+    private TrayAnimator trayAnimator;
 
     public TrayView TrayView { get => trayView; }
     public StackController ActiveStack
@@ -27,6 +28,7 @@ public sealed class TrayController : MonoBehaviour
     public void Initialize(IStackFactory stackFactory, GameConfig config)
     {
         this.stackFactory = stackFactory;
+        trayAnimator = new TrayAnimator(config.InstantiateStackDuration);
 
         if (config.StackItemViewPrefabs.Length == 0 || config.StackItemViewPrefabs.Length != config.ColorsCount)
         {
@@ -115,6 +117,7 @@ public sealed class TrayController : MonoBehaviour
         for (int slotIndex = 0; slotIndex < slotCount; slotIndex++)
         {
             StackController stack = stackFactory.CreateStackForSlot(slotIndex);
+            trayAnimator.AnimateInstantiateStackToSlot(stack.GetStackView().transform);
             trayStacks.Add(stack);
         }
 

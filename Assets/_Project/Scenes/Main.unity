@@ -172,7 +172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: 9987ff7fed2ca97419c37e31961f7476, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -525,7 +525,7 @@ MonoBehaviour:
   gridRoot: {fileID: 1769683425}
   cellViewPrefab: {fileID: 3486389005043071539, guid: 0a5c3ade4d6fc294bbb95ea5864e3337,
     type: 3}
-  yStackOffset: 0.25
+  yStackOffset: 0.28
   cellWidthSpacing: 3
   cellHeightSpacing: 1
   gridOrigin: {x: 0, y: 0}
@@ -1360,7 +1360,7 @@ MonoBehaviour:
   clockBoarder: {fileID: 1030666480}
   clockButton: {fileID: 952851456}
   clockHand: {fileID: 1411269568}
-  targetHue: 0.72
+  targetHue: 0.36
   middleSliderTargetHue: 0.82
   minimalSliderTargetHue: 0.72
   swapColorMaterial: {fileID: 2100000, guid: e95ac4a00a0b0254ea4e9eba40046965, type: 2}

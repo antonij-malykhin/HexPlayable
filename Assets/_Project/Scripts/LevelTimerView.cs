@@ -23,15 +23,17 @@ public sealed class LevelTimerView : MonoBehaviour
     private bool initializedHandRotation;
     private Sequence scaleSequence;
     private Sequence shakeSequence;
+    private Coroutine mediumWarningCoroutine;
     private Tween sliderToMiddleColorTween;
     private TweenerCore<float, float, FloatOptions> sliderToMinimalColorTween;
 
     public void Initialize(LevelTimer levelTimer)
     {
-        sliderBoarder.material = Instantiate(swapColorMaterial);
-        clockBoarder.material = Instantiate(swapColorMaterial);
-        clockButton.material = Instantiate(swapColorMaterial);
-        fillImage.material = Instantiate(swapColorMaterial);
+        Material originalMaterial = Instantiate(swapColorMaterial);
+        sliderBoarder.material = new Material(originalMaterial);
+        clockBoarder.material = new Material(originalMaterial);
+        clockButton.material = new Material(originalMaterial);
+        fillImage.material = new Material(fillImage.material);
         fillImage.material.SetFloat("_HueShift", 1f);
         Unsubscribe();
         timer = levelTimer;
@@ -47,6 +49,12 @@ public sealed class LevelTimerView : MonoBehaviour
 
     private void OnDestroy()
     {
+        if (mediumWarningCoroutine != null)
+        {
+            StopCoroutine(mediumWarningCoroutine);
+            mediumWarningCoroutine = null;
+        }
+
         Unsubscribe();
     }
 
@@ -64,35 +72,33 @@ public sealed class LevelTimerView : MonoBehaviour
             timerSlider.SetValueWithoutNotify(clamped);
         }
 
-        return;
         if (fillImage != null)
         {
             if (clamped < 0.7f && sliderToMiddleColorTween == null)
             {
-                //sliderToMiddleColorTween = fillImage.material.DOFloat(middleSliderTargetHue, "_HueShift", 1.2f);
+                sliderToMiddleColorTween = fillImage.material.DOFloat(middleSliderTargetHue, "_HueShift", 1.2f);
             }
             else if (sliderToMinimalColorTween == null && clamped <= 0.4f)
             {
-                //sliderToMinimalColorTween = fillImage.material.DOFloat(minimalSliderTargetHue, "_HueShift", 1.2f);
+                sliderToMinimalColorTween = fillImage.material.DOFloat(minimalSliderTargetHue, "_HueShift", 1.2f);
             }
 
-            if (clamped > 0.4f && clamped <= 0.9f && scaleSequence == null)
+            if (clamped > 0.1f && clamped <= 0.2f &&  scaleSequence == null)
             {
-                scaleSequence = DOTween.Sequence().SetLoops(-1, LoopType.Restart).SetDelay(0.5f);
-                scaleSequence.Append(clockRoot.transform.DOScale(1.2f, 0.2f).SetEase(Ease.OutQuint));
-                scaleSequence.Join(sliderBoarder.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
-                scaleSequence.Join(clockBoarder.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
-                scaleSequence.Join(clockButton.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
-                scaleSequence.Append(clockRoot.transform.DOScale(1f, 0.2f).SetEase(Ease.InQuint));
-                scaleSequence.Join(sliderBoarder.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
-                scaleSequence.Join(clockBoarder.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
-                scaleSequence.Join(clockButton.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
-            } else if (clamped <= 0.4f && shakeSequence == null)
+                RunDOTweenMediumWarningAnimation();
+            }
+            else if (clamped > 0f && clamped <= 0.1f && shakeSequence == null)
             {
                 if (scaleSequence != null)
                 {
                     scaleSequence.Kill(true);
                     scaleSequence = null;
+                }
+
+                if (mediumWarningCoroutine != null)
+                {
+                    StopCoroutine(mediumWarningCoroutine);
+                    mediumWarningCoroutine = null;
                 }
                 
                 clockRoot.transform.DOScale(1f, 0.2f).SetEase(Ease.InQuint);
@@ -101,7 +107,7 @@ public sealed class LevelTimerView : MonoBehaviour
                 shakeSequence.Append(clockRoot.transform.DORotate(new Vector3(0f, 0f, -20f), 0.4f).SetEase(Ease.InOutSine));
                 shakeSequence.Append(clockRoot.transform.DORotate(new Vector3(0f, 0f, 0f), 0.2f).SetEase(Ease.InOutSine));
                 
-                clockRoot.transform.DOMoveY(clockRoot.transform.position.y + 25f, 0.1f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine);
+                clockRoot.transform.DOMoveY(clockRoot.transform.position.y + 15f, 0.1f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine);
             } else if (clamped <= 0f)
             {
                 if (scaleSequence != null)
@@ -115,6 +121,8 @@ public sealed class LevelTimerView : MonoBehaviour
                     shakeSequence.Kill();
                     shakeSequence = null;
                 }
+
+                clockRoot.transform.DOKill();
             }
         }
 
@@ -126,16 +134,17 @@ public sealed class LevelTimerView : MonoBehaviour
         }
     }
 
-    private Tween AnimateHue(Image image, float targetHue, float duration)
+    private void RunDOTweenMediumWarningAnimation()
     {
-        // Получаем текущие значения насыщенности и яркости вашего спрайта
-        Color.RGBToHSV(image.color, out float currentH, out float currentS, out float currentV);
-
-        // Плавно меняем только Hue (оттенок), сохраняя яркость и насыщенность оригинального спрайта
-        return DOTween.To(() => currentH, x => {
-            Color newColor = Color.HSVToRGB(x, currentS, currentV);
-            image.color = newColor;
-        }, targetHue, duration);
+        scaleSequence = DOTween.Sequence().SetLoops(-1, LoopType.Restart).SetDelay(0.5f);
+        scaleSequence.Append(clockRoot.transform.DOScale(1.2f, 0.2f).SetEase(Ease.OutQuint));
+        scaleSequence.Join(sliderBoarder.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
+        scaleSequence.Join(clockBoarder.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
+        scaleSequence.Join(clockButton.material.DOFloat(targetHue, "_HueShift", 0.2f).SetEase(Ease.OutQuint));
+        scaleSequence.Append(clockRoot.transform.DOScale(1f, 0.2f).SetEase(Ease.InQuint));
+        scaleSequence.Join(sliderBoarder.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
+        scaleSequence.Join(clockBoarder.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
+        scaleSequence.Join(clockButton.material.DOFloat(0f, "_HueShift", 0.2f).SetEase(Ease.InQuint));
     }
 
     private void CacheInitialHandRotation()

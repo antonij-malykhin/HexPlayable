@@ -45,6 +45,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemsRoot: {fileID: 2192764583159383456}
-  itemVerticalOffset: 0.09
+  itemVerticalOffset: 0.135
   shadowRenderer: {fileID: 0}
   animationBackend: 0
